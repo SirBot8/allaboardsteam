@@ -7,70 +7,112 @@
 <meta name="description" content="Free, hands-on science, technology, engineering, art and math programs for students in our community.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <style>
-html{scroll-behavior:smooth}
-body{margin:0;-webkit-font-smoothing:antialiased}
-@media (max-width: 720px){
-  h1{font-size:48px !important;letter-spacing:-1.5px !important}
-  h2{font-size:36px !important;letter-spacing:-1px !important}
-  section{padding-top:64px !important;padding-bottom:64px !important}
-}
-@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
-a{color:#111111}a:hover{color:#5F5F5F}
-</style>
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--font);-webkit-font-smoothing:antialiased;overflow-x:clip;color-scheme:var(--scheme)}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+h1{font-weight:var(--hw);font-size:clamp(44px,8vw,92px);line-height:1.0;letter-spacing:-0.04em}
+h2{font-weight:var(--hw);font-size:clamp(34px,5vw,56px);line-height:1.05;letter-spacing:-0.035em}
+h3{font-size:22px;font-weight:600;letter-spacing:-0.02em;line-height:1.25}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.muted{color:var(--muted)}
+.lead{font-size:clamp(18px,2vw,20px);line-height:1.55;color:var(--muted);max-width:640px}
+.eyebrow{font-size:15px;font-weight:600;color:var(--muted)}
+section{padding:clamp(64px,10vw,120px) 0}
+.band{background:var(--soft)}
+.rule{border-top:1px solid var(--line)}
+header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:20px;padding-bottom:20px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:17px;letter-spacing:-0.01em}
+nav.menu{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:15px;font-weight:500}
+nav.menu a{text-decoration:none;padding:10px 0;border-bottom:2px solid transparent}
+nav.menu a.on{border-bottom-color:currentColor}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border-radius:999px;background:var(--btn);color:var(--btnink);font:600 16px var(--font);text-decoration:none;border:0;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line2)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.tile{border-radius:16px;display:flex;align-items:center;justify-content:center;color:#111}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.split{display:grid;gap:40px 64px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));align-items:start}
+.card{background:var(--card);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:10px}
+.meta{font-size:15px;color:var(--muted)}
+.stats{display:grid;gap:32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+.stat b{display:block;font-size:clamp(40px,5vw,60px);font-weight:var(--hw);letter-spacing:-0.04em;line-height:1}
+.stat span{font-size:16px;color:var(--muted)}
+.steps{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.step{display:flex;flex-direction:column;gap:8px}
+.step i{font-style:normal;display:inline-flex;width:36px;height:36px;border-radius:50%;align-items:center;justify-content:center;background:var(--btn);color:var(--btnink);font-weight:600;font-size:15px}
+.form{display:flex;flex-direction:column;gap:16px;background:var(--card);border-radius:20px;padding:clamp(20px,4vw,36px)}
+.form label{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600}
+.form .opt{font-weight:400;color:var(--muted)}
+.form .two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr))}
+input,select,textarea{font:16px var(--font);color:var(--ink);background:var(--field);border:1px solid var(--line2);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+.msg{background:var(--soft);border-radius:12px;padding:14px 16px;font-size:16px}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:28px}
+.faq summary::after{content:"+";font-weight:400;font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"\2212"}
+.faq p{margin-top:10px;color:var(--muted)}
+.rows{display:flex;flex-direction:column}
+.row{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:16px;align-items:center;padding:18px 0;border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row .sw{width:56px;height:56px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#111}
+.row .tag{font-size:14px;color:var(--muted);text-align:end}
+footer.foot{background:var(--footbg);color:var(--footink)}
+footer.foot .wrap{padding-top:64px;padding-bottom:40px;display:flex;flex-direction:column;gap:48px}
+.fcols{display:flex;flex-wrap:wrap;justify-content:space-between;gap:40px}
+.fcol{display:flex;flex-direction:column;gap:10px;font-size:15px}
+.fcol b{font-size:14px}
+.fcol a,.fcol span{color:var(--footmuted);text-decoration:none}
+.fcol .brand span{color:inherit}
+.faq summary::-webkit-details-marker{display:none}
+.fbase{border-top:1px solid var(--footline);padding-top:24px;font-size:14px;color:var(--footmuted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.portrait{aspect-ratio:4/5;max-height:560px;width:100%}
+blockquote{margin:0;font-size:clamp(22px,3vw,30px);line-height:1.4;letter-spacing:-0.015em;font-weight:var(--hw)}
+@media(max-width:600px){.row{grid-template-columns:56px minmax(0,1fr)}.row .tag{grid-column:2;text-align:start;margin-top:-10px}.row .sw{width:48px;height:48px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+:root,body{--scheme:light;--bg:#F3F0EA;--ink:#1A1A1A;--muted:#5C5852;--soft:#E9E4DB;--card:#FBFAF7;--field:#FFFFFF;--line:#DDD6CA;--line2:#C9C0B1;--btn:#1A1A1A;--btnink:#F3F0EA;--focus:#2348C4;--footbg:#1A1A1A;--footink:#F3F0EA;--footmuted:#A8A196;--footline:#34312C;--hw:600;--font:'Instrument Sans',system-ui,sans-serif}
+h1{letter-spacing:-0.045em}
+.mosaic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:minmax(120px,1fr);gap:12px;min-height:520px}
+.mosaic .tile svg{width:70%;height:auto;max-height:80%}
+.mosaic .big{grid-column:span 2;grid-row:span 2}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));border-top:1px solid var(--line)}
+.facts div{padding:16px 16px 0 0}.facts b{display:block;font-size:15px}.facts span{font-size:15px;color:var(--muted)}
+@media(max-width:600px){.mosaic{min-height:360px;grid-auto-rows:minmax(90px,1fr)}}</style>
 </head>
 <body>
-<div style="width: 100%; background: #FFFFFF; color: #111111; font-family: 'Inter Tight', system-ui, sans-serif">
-  <header style="position: relative; z-index: 1">
-    <div style="max-width: 1280px; margin: 0 auto; padding: 22px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-      <a href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #111111"><svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#111111"></rect><path d="M14.5 35 L24 13 L33.5 35" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M18.3 27 H29.7" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"></path></svg><span style="font-weight: 600; font-size: 17px; letter-spacing: -0.3px">All Aboard STEAM</span></a>
-      <nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px; font-weight: 500">
-        <a href="index.html" style="text-decoration: none; color: #111111; border-bottom: 2px solid #111111; padding-bottom: 2px" aria-current="page">Home</a>
-        <a href="mission.html" style="text-decoration: none; color: #111111">Our mission</a>
-        <a href="founder.html" style="text-decoration: none; color: #111111">Founder</a>
-      </nav>
-    </div>
-  </header>
-  <section id="top" style="padding: 96px 0 88px; display: flex; flex-direction: column; gap: 64px">
-    <div style="max-width: 1280px; margin: 0 auto; padding: 0 32px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 26px"><h1 style="margin: 0; font-weight: 500; font-size: 92px; line-height: 1.0; letter-spacing: -3.5px; max-width: 1000px">Big ideas start with hands-on learning</h1><p style="margin: 0; font-size: 20px; line-height: 1.55; color: #5F5F5F; max-width: 600px">Free, hands-on science, technology, engineering, art and math for students in our community. No cost, no experience needed.</p><div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center"><a href="#join" style="text-decoration: none; background: #111111; color: #FFFFFF; padding: 16px 30px; border-radius: 999px; font-weight: 600; font-size: 16px">Sign up free</a><a href="#programs" style="text-decoration: none; border: 1px solid #CFCFCF; color: #111111; padding: 15px 29px; border-radius: 999px; font-weight: 600; font-size: 16px">Explore programs</a></div><span style="font-size: 14px; color: #5F5F5F">Always free. All materials provided.</span></div>
-    <div style="max-width: 1280px; margin: 0 auto; padding: 0 32px; display: flex; gap: 20px; overflow-x: auto; justify-content: safe center"><div style="flex: 0 0 220px; display: flex; flex-direction: column; gap: 12px"><div style="height: 320px; border-radius: 16px; background: #FDE7DD; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 200 240" width="180" height="216" aria-hidden="true"><circle cx="100" cy="128" r="58" fill="none" stroke="#111111" stroke-width="6"></circle><circle cx="82" cy="112" r="12" fill="#111111"></circle><circle cx="118" cy="140" r="8" fill="#111111"></circle><circle cx="104" cy="96" r="5" fill="#111111"></circle><circle cx="150" cy="58" r="14" fill="none" stroke="#111111" stroke-width="6"></circle><circle cx="58" cy="52" r="8" fill="#111111"></circle></svg></div><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 600; color: #111111">Kitchen chemistry</span><span style="font-size: 14px; color: #111111; opacity: 0.7">Science</span></div></div><div style="flex: 0 0 220px; display: flex; flex-direction: column; gap: 12px"><div style="height: 320px; border-radius: 16px; background: #E3ECFF; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 200 240" width="180" height="216" aria-hidden="true"><rect x="40" y="60" width="120" height="120" rx="14" fill="none" stroke="#111111" stroke-width="6"></rect><rect x="76" y="96" width="48" height="48" rx="6" fill="#111111"></rect><path d="M100 60 V30 M100 180 V210 M40 120 H14 M160 120 H186 M70 60 V40 M130 180 V200" stroke="#111111" stroke-width="6" stroke-linecap="round"></path></svg></div><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 600; color: #111111">Build a circuit</span><span style="font-size: 14px; color: #111111; opacity: 0.7">Technology</span></div></div><div style="flex: 0 0 220px; display: flex; flex-direction: column; gap: 12px"><div style="height: 320px; border-radius: 16px; background: #E0F4EC; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 200 240" width="180" height="216" aria-hidden="true"><path d="M20 170 H180" stroke="#111111" stroke-width="6" stroke-linecap="round"></path><path d="M20 170 L50 110 L80 170 L110 110 L140 170 L170 110" fill="none" stroke="#111111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></path><path d="M50 110 H170" stroke="#111111" stroke-width="6" stroke-linecap="round"></path><circle cx="50" cy="60" r="16" fill="#111111"></circle></svg></div><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 600; color: #111111">Bridge challenge</span><span style="font-size: 14px; color: #111111; opacity: 0.7">Engineering</span></div></div><div style="flex: 0 0 220px; display: flex; flex-direction: column; gap: 12px"><div style="height: 320px; border-radius: 16px; background: #F3E6FA; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 200 240" width="180" height="216" aria-hidden="true"><circle cx="78" cy="104" r="50" fill="#111111" fill-opacity="0.85"></circle><circle cx="124" cy="104" r="50" fill="#111111" fill-opacity="0.5"></circle><circle cx="101" cy="146" r="50" fill="#111111" fill-opacity="0.3"></circle></svg></div><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 600; color: #111111">Light and color</span><span style="font-size: 14px; color: #111111; opacity: 0.7">Art</span></div></div><div style="flex: 0 0 220px; display: flex; flex-direction: column; gap: 12px"><div style="height: 320px; border-radius: 16px; background: #FFF2CC; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 200 240" width="180" height="216" aria-hidden="true"><rect x="30" y="40" width="140" height="140" fill="none" stroke="#111111" stroke-width="6"></rect><rect x="60" y="70" width="80" height="80" fill="none" stroke="#111111" stroke-width="6"></rect><rect x="86" y="96" width="28" height="28" fill="#111111"></rect><path d="M30 40 L170 180" stroke="#111111" stroke-width="4"></path></svg></div><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 600; color: #111111">Pattern puzzles</span><span style="font-size: 14px; color: #111111; opacity: 0.7">Math</span></div></div></div>
-  </section>
-  <section style="border-top: 1px solid #EAEAEA; border-bottom: 1px solid #EAEAEA">
-    <div style="max-width: 1280px; margin: 0 auto; padding: 72px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px; text-align: center">
-      <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 64px; font-weight: 500; letter-spacing: -2px; line-height: 1">$0</span><span style="font-size: 16px; color: #5F5F5F">cost to families</span></div>
-      <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 64px; font-weight: 500; letter-spacing: -2px; line-height: 1">5</span><span style="font-size: 16px; color: #5F5F5F">subjects in every program</span></div>
-      
-    </div>
-  </section>
-  <section id="how" style="max-width: 1280px; margin: 0 auto; padding: 120px 32px; display: flex; flex-direction: column; gap: 56px">
-    <h2 style="margin: 0; font-weight: 500; font-size: 56px; line-height: 1.05; letter-spacing: -2.1px; max-width: 760px; ">A better way to explore STEAM</h2>
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 48px"><div style="display: flex; flex-direction: column; gap: 10px"><h3 style="margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -0.5px">Learn by doing</h3><p style="margin: 0; font-size: 17px; line-height: 1.6; color: #5F5F5F">Every session is a hands-on project, not a lecture.</p></div><div style="display: flex; flex-direction: column; gap: 10px"><h3 style="margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -0.5px">Everything provided</h3><p style="margin: 0; font-size: 17px; line-height: 1.6; color: #5F5F5F">Tools and materials are ready when students arrive.</p></div><div style="display: flex; flex-direction: column; gap: 10px"><h3 style="margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -0.5px">Open to everyone</h3><p style="margin: 0; font-size: 17px; line-height: 1.6; color: #5F5F5F">No experience, grades or fees. Just curiosity.</p></div></div>
-  </section>
-  <section id="programs" style="background: #F5F5F5; color: #111111">
-    <div style="max-width: 1280px; margin: 0 auto; padding: 120px 32px; display: flex; flex-direction: column; gap: 48px">
-      <h2 style="margin: 0; font-weight: 500; font-size: 56px; line-height: 1.05; letter-spacing: -2.1px; ">Programs</h2>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px"><a href="#join" style="text-decoration: none; color: #111111; background: #FFFFFF; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 10px; min-height: 150px; justify-content: space-between"><div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 22px; font-weight: 600">Science</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5F5F5F">Experiments that build real understanding.</p></div><span style="font-size: 15px; font-weight: 600">Learn more →</span></a><a href="#join" style="text-decoration: none; color: #111111; background: #FFFFFF; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 10px; min-height: 150px; justify-content: space-between"><div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 22px; font-weight: 600">Technology</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5F5F5F">Coding, circuits and digital tools.</p></div><span style="font-size: 15px; font-weight: 600">Learn more →</span></a><a href="#join" style="text-decoration: none; color: #111111; background: #FFFFFF; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 10px; min-height: 150px; justify-content: space-between"><div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 22px; font-weight: 600">Engineering</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5F5F5F">Design, build and test solutions.</p></div><span style="font-size: 15px; font-weight: 600">Learn more →</span></a><a href="#join" style="text-decoration: none; color: #111111; background: #FFFFFF; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 10px; min-height: 150px; justify-content: space-between"><div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 22px; font-weight: 600">Art</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5F5F5F">Design thinking and creative work.</p></div><span style="font-size: 15px; font-weight: 600">Learn more →</span></a><a href="#join" style="text-decoration: none; color: #111111; background: #FFFFFF; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 10px; min-height: 150px; justify-content: space-between"><div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 22px; font-weight: 600">Math</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5F5F5F">Logic, numbers and patterns.</p></div><span style="font-size: 15px; font-weight: 600">Learn more →</span></a><a href="#join" style="text-decoration: none; color: #111111; background: #FFFFFF; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 10px; min-height: 150px; justify-content: space-between"><div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 22px; font-weight: 600">Family days</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5F5F5F">Sessions where families learn together.</p></div><span style="font-size: 15px; font-weight: 600">Learn more →</span></a></div>
-    </div>
-  </section>
-  <section id="join" style="max-width: 1280px; margin: 0 auto; padding: 140px 32px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px">
-    <h2 style="margin: 0; font-weight: 500; font-size: 72px; line-height: 1.0; letter-spacing: -3.5px; max-width: 900px">Ready to get started?</h2>
-    <p style="margin: 0; font-size: 19px; line-height: 1.55; color: #5F5F5F; max-width: 560px">Sign-up details and session times are coming soon. Check back here to save a spot.</p>
-    <a href="#join" style="text-decoration: none; background: #111111; color: #FFFFFF; padding: 16px 30px; border-radius: 999px; font-weight: 600; font-size: 16px">Sign up free</a>
-  </section>
-  <footer id="contact" style="background: #111111; color: #FFFFFF">
-    <div style="max-width: 1280px; margin: 0 auto; padding: 72px 32px 40px; display: flex; flex-direction: column; gap: 56px">
-      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px">
-        <div style="display: flex; flex-direction: column; gap: 14px; max-width: 320px"><div style="display: flex; align-items: center; gap: 10px"><svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#FFFFFF"></rect><path d="M14.5 35 L24 13 L33.5 35" fill="none" stroke="#111111" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M18.3 27 H29.7" stroke="#111111" stroke-width="3.2" stroke-linecap="round"></path></svg><span style="font-weight: 600; font-size: 17px">All Aboard STEAM</span></div><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #A3A3A3">Free STEAM programs for our community.</p></div>
-        <div style="display: flex; flex-wrap: wrap; gap: 64px">
-          <div style="display: flex; flex-direction: column; gap: 12px"><span style="font-size: 14px; font-weight: 600; color: #FFFFFF">Program</span><a href="mission.html" style="text-decoration: none; font-size: 15px; color: #A3A3A3">Our mission</a><a href="founder.html" style="text-decoration: none; font-size: 15px; color: #A3A3A3">Founder</a><a href="#programs" style="text-decoration: none; font-size: 15px; color: #A3A3A3">Programs</a><a href="#join" style="text-decoration: none; font-size: 15px; color: #A3A3A3">Schedule</a></div>
-          <div style="display: flex; flex-direction: column; gap: 12px"><span style="font-size: 14px; font-weight: 600; color: #FFFFFF">Get involved</span><a href="#contact" style="text-decoration: none; font-size: 15px; color: #A3A3A3">Volunteer</a><a href="#contact" style="text-decoration: none; font-size: 15px; color: #A3A3A3">Donate supplies</a><a href="#contact" style="text-decoration: none; font-size: 15px; color: #A3A3A3">Partner with us</a></div>
-          <div style="display: flex; flex-direction: column; gap: 12px"><span style="font-size: 14px; font-weight: 600">Contact</span><span style="font-size: 15px; color: #A3A3A3">Contact details coming soon</span></div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #2A2A2A; padding-top: 24px; font-size: 14px; color: #A3A3A3">allaboardsteam.org</div>
-    </div>
-  </footer>
-</div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#1A1A1A"/><path d="M14.5 35 L24 13 L33.5 35" fill="none" stroke="#F3F0EA" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.3 27 H29.7" stroke="#F3F0EA" stroke-width="3.2" stroke-linecap="round"/></svg><span>All Aboard STEAM</span></a>
+  <nav class="menu" aria-label="Main"><a href="index.html" class="on" aria-current="page">Home</a><a href="mission.html">Our mission</a><a href="founder.html">Founder</a></nav>
+</div></header>
+<main>
+<section style="padding-top:48px"><div class="wrap split" style="align-items:center">
+  <div style="display:flex;flex-direction:column;gap:24px">
+    <h1>Hands-on STEAM for every kid, free</h1>
+    <p class="lead">Science, technology, engineering, art and math, taught through real projects students build themselves. Open to everyone, with every material provided.</p>
+    <div class="btns"><a class="btn" href="#projects">See what we build</a><a class="btn ghost" href="mission.html">Our mission</a></div>
+    <div class="facts"><div><b>Free</b><span>Materials provided</span></div><div><b>Open to everyone</b><span>No experience needed</span></div><div><b>Hands-on</b><span>A real project every session</span></div><div><b>Five subjects</b><span>Science through math</span></div></div>
+  </div>
+  <div class="mosaic" aria-hidden="true"><div class="tile big" style="background:#FDE7DD"><svg viewBox="0 0 200 240" width="180" height="216" aria-hidden="true"><circle cx="100" cy="128" r="58" fill="none" stroke="currentColor" stroke-width="6"/><circle cx="82" cy="112" r="12" fill="currentColor"/><circle cx="118" cy="140" r="8" fill="currentColor"/><circle cx="104" cy="96" r="5" fill="currentColor"/><circle cx="150" cy="58" r="14" fill="none" stroke="currentColor" stroke-width="6"/><circle cx="58" cy="52" r="8" fill="currentColor"/></svg></div><div class="tile " style="background:#E3ECFF"><svg viewBox="0 0 200 240" width="180" height="216" aria-hidden="true"><rect x="40" y="60" width="120" height="120" rx="14" fill="none" stroke="currentColor" stroke-width="6"/><rect x="76" y="96" width="48" height="48" rx="6" fill="currentColor"/><path d="M100 60 V30 M100 180 V210 M40 120 H14 M160 120 H186 M70 60 V40 M130 180 V200" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg></div><div class="tile " style="background:#E0F4EC"><svg viewBox="0 0 200 240" width="180" height="216" aria-hidden="true"><path d="M20 170 H180" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M20 170 L50 110 L80 170 L110 110 L140 170 L170 110" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 110 H170" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><circle cx="50" cy="60" r="16" fill="currentColor"/></svg></div><div class="tile " style="background:#F3E6FA"><svg viewBox="0 0 200 240" width="180" height="216" aria-hidden="true"><circle cx="78" cy="104" r="50" fill="currentColor" fill-opacity="0.85"/><circle cx="124" cy="104" r="50" fill="currentColor" fill-opacity="0.5"/><circle cx="101" cy="146" r="50" fill="currentColor" fill-opacity="0.3"/></svg></div><div class="tile " style="background:#FFF2CC"><svg viewBox="0 0 200 240" width="180" height="216" aria-hidden="true"><rect x="30" y="40" width="140" height="140" fill="none" stroke="currentColor" stroke-width="6"/><rect x="60" y="70" width="80" height="80" fill="none" stroke="currentColor" stroke-width="6"/><rect x="86" y="96" width="28" height="28" fill="currentColor"/><path d="M30 40 L170 180" stroke="currentColor" stroke-width="4"/></svg></div><div class="tile " style="background:#E6F3F7"><svg viewBox="0 0 200 240" width="180" height="216" aria-hidden="true"><path d="M100 30 C130 60 136 110 124 160 H76 C64 110 70 60 100 30 Z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/><circle cx="100" cy="92" r="14" fill="currentColor"/><path d="M76 140 L52 176 H78 M124 140 L148 176 H122" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/><path d="M90 176 V206 M110 176 V196" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg></div></div>
+</div></section>
+<section class="band"><div class="wrap" style="display:flex;flex-direction:column;gap:48px"><h2 style="max-width:760px">A better way to explore STEAM</h2><div class="grid" style="gap:40px"><div style="display:flex;flex-direction:column;gap:8px"><h3>Learn by doing</h3><p class="muted">Every session is a hands-on project, not a lecture.</p></div><div style="display:flex;flex-direction:column;gap:8px"><h3>Everything provided</h3><p class="muted">Tools, kits and materials are ready when students arrive.</p></div><div style="display:flex;flex-direction:column;gap:8px"><h3>Open to everyone</h3><p class="muted">No experience or grades needed. Just bring curiosity.</p></div></div></div></section>
+<section id="projects"><div class="wrap split">
+  <div style="display:flex;flex-direction:column;gap:14px"><h2>What students build</h2><p class="lead">Every subject in STEAM gets its turn. Here are a few of the projects students can try.</p></div>
+  <div class="rows"><div class="row"><div class="sw" style="background:#FDE7DD"><svg viewBox="0 0 200 240" width="40" height="48" aria-hidden="true"><circle cx="100" cy="128" r="58" fill="none" stroke="currentColor" stroke-width="6"/><circle cx="82" cy="112" r="12" fill="currentColor"/><circle cx="118" cy="140" r="8" fill="currentColor"/><circle cx="104" cy="96" r="5" fill="currentColor"/><circle cx="150" cy="58" r="14" fill="none" stroke="currentColor" stroke-width="6"/><circle cx="58" cy="52" r="8" fill="currentColor"/></svg></div><div><h3 style="font-size:19px">Kitchen chemistry</h3><p class="muted" style="font-size:16px">Mix, fizz and measure with safe everyday ingredients.</p></div><span class="tag">Science</span></div><div class="row"><div class="sw" style="background:#E3ECFF"><svg viewBox="0 0 200 240" width="40" height="48" aria-hidden="true"><rect x="40" y="60" width="120" height="120" rx="14" fill="none" stroke="currentColor" stroke-width="6"/><rect x="76" y="96" width="48" height="48" rx="6" fill="currentColor"/><path d="M100 60 V30 M100 180 V210 M40 120 H14 M160 120 H186 M70 60 V40 M130 180 V200" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg></div><div><h3 style="font-size:19px">Build a circuit</h3><p class="muted" style="font-size:16px">Light an LED and make a buzzer with a simple circuit.</p></div><span class="tag">Technology</span></div><div class="row"><div class="sw" style="background:#E0F4EC"><svg viewBox="0 0 200 240" width="40" height="48" aria-hidden="true"><path d="M20 170 H180" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M20 170 L50 110 L80 170 L110 110 L140 170 L170 110" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 110 H170" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><circle cx="50" cy="60" r="16" fill="currentColor"/></svg></div><div><h3 style="font-size:19px">Bridge challenge</h3><p class="muted" style="font-size:16px">Design a bridge from craft sticks and test how much it holds.</p></div><span class="tag">Engineering</span></div><div class="row"><div class="sw" style="background:#F3E6FA"><svg viewBox="0 0 200 240" width="40" height="48" aria-hidden="true"><circle cx="78" cy="104" r="50" fill="currentColor" fill-opacity="0.85"/><circle cx="124" cy="104" r="50" fill="currentColor" fill-opacity="0.5"/><circle cx="101" cy="146" r="50" fill="currentColor" fill-opacity="0.3"/></svg></div><div><h3 style="font-size:19px">Light and color</h3><p class="muted" style="font-size:16px">Mix light, cast shadows and make a color-wheel spinner.</p></div><span class="tag">Art</span></div><div class="row"><div class="sw" style="background:#FFF2CC"><svg viewBox="0 0 200 240" width="40" height="48" aria-hidden="true"><rect x="30" y="40" width="140" height="140" fill="none" stroke="currentColor" stroke-width="6"/><rect x="60" y="70" width="80" height="80" fill="none" stroke="currentColor" stroke-width="6"/><rect x="86" y="96" width="28" height="28" fill="currentColor"/><path d="M30 40 L170 180" stroke="currentColor" stroke-width="4"/></svg></div><div><h3 style="font-size:19px">Pattern puzzles</h3><p class="muted" style="font-size:16px">Find the rules behind tilings, symmetry and number patterns.</p></div><span class="tag">Math</span></div></div></div></section>
+<section class="rule"><div class="wrap stats"><div class="stat"><b>$0</b><span>cost to families</span></div><div class="stat"><b>5</b><span>subjects in every program</span></div><div class="stat"><b>100%</b><span>of materials provided</span></div></div></section>
+<section id="faq" class="band"><div class="wrap split"><h2>Questions from families</h2><div class="faq"><details><summary>Does it really cost nothing?</summary><p>Yes. Every program is free, and we provide every tool and material.</p></details><details><summary>Who can join?</summary><p>Everyone is welcome. No experience, grades or background needed. Age groups will be shared with the sign-up details.</p></details><details><summary>What should my student bring?</summary><p>Just curiosity. We handle the rest.</p></details><details><summary>When do sign-ups open?</summary><p>Sign-up details and session times are coming soon. Check back here.</p></details><details><summary>How can I help?</summary><p>We welcome volunteers, supply donations and local partners. Contact details are coming soon.</p></details></div></div></section>
+<section class=""><div class="wrap" style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:24px">
+  <h2 style="font-size:clamp(40px,6vw,72px);max-width:900px">Curious? Come build with us.</h2><p class="lead">Sign-up details and session times are coming soon. Check back here to save a spot.</p><div class="btns" style="justify-content:center"><a class="btn" href="mission.html">Our mission</a><a class="btn ghost" href="founder.html">Meet the founder</a></div></div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="fcols">
+    <div class="fcol" style="max-width:320px"><div class="brand"><svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#F3F0EA"/><path d="M14.5 35 L24 13 L33.5 35" fill="none" stroke="#1A1A1A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.3 27 H29.7" stroke="#1A1A1A" stroke-width="3.2" stroke-linecap="round"/></svg><span>All Aboard STEAM</span></div><span>Free, hands-on STEAM programs for students. Materials provided, open to everyone.</span></div>
+    <div class="fcol"><b>Explore</b><a href="index.html">Home</a><a href="mission.html">Our mission</a><a href="founder.html">Founder</a></div>
+    <div class="fcol"><b>Contact</b><span>Contact details coming soon</span></div>
+  </div>
+  <div class="fbase"><span>© 2026 All Aboard STEAM</span><span>allaboardsteam.org</span></div>
+</div></footer>
 </body>
 </html>
