@@ -80,6 +80,10 @@ h1{letter-spacing:-0.045em}
 .mosaic .big{grid-column:span 2;grid-row:span 2}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));border-top:1px solid var(--line)}
 .facts div{padding:16px 16px 0 0}.facts b{display:block;font-size:15px}.facts span{font-size:15px;color:var(--muted)}
+.beliefs{display:flex;flex-direction:column}
+.belief{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:4px 24px;padding:22px 0;border-top:1px solid var(--line);align-items:baseline}
+.belief:last-child{border-bottom:1px solid var(--line)}
+.belief h3{font-size:20px}
 img.hero-photo,img.proj-photo{display:block;width:100%;height:auto;border-radius:16px;object-fit:cover}
 img.proj-photo{max-height:640px}
 @media(max-width:600px){.mosaic{min-height:360px;grid-auto-rows:minmax(90px,1fr)}}</style>
