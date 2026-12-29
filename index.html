@@ -84,7 +84,16 @@ h1{letter-spacing:-0.045em}
 .belief{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:4px 24px;padding:22px 0;border-top:1px solid var(--line);align-items:baseline}
 .belief:last-child{border-bottom:1px solid var(--line)}
 .belief h3{font-size:20px}
-img.hero-photo,img.proj-photo{display:block;width:100%;height:auto;border-radius:16px;object-fit:cover}
+img.hero-photo,img.proj-photo,img.wide-photo{display:block;width:100%;height:auto;border-radius:16px;object-fit:cover}
+.peach{background:#FDE2D6}.sky{background:#DCE8FF}.mint{background:#D9F2E6}.lilac{background:#EEDFF8}.butter{background:#FFEFC2}
+.fcard{border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:10px;color:#1A1A1A}
+.fcard p{color:#3D3A36}
+.belief h3{display:flex;align-items:center;gap:12px}
+.belief h3::before{content:"";flex:none;width:14px;height:14px;border-radius:50%;background:var(--dot)}
+.steps .step:nth-child(1) i{background:#F26B4F}.steps .step:nth-child(2) i{background:#4D7CFE}.steps .step:nth-child(3) i{background:#2FA36B}
+.steps .step i{color:#FFFFFF}
+.facts b{display:flex;align-items:center;gap:8px}.facts b::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--dot)}
+.photo-note{font-size:15px;color:var(--muted);margin-top:10px}
 img.proj-photo{max-height:640px}
 @media(max-width:600px){.mosaic{min-height:360px;grid-auto-rows:minmax(90px,1fr)}}</style>
 </head>
@@ -99,18 +108,18 @@ img.proj-photo{max-height:640px}
     <h1>Hands-on STEAM for every kid, free</h1>
     <p class="lead">Science, technology, engineering, art and math, taught through real projects students build themselves. Open to everyone.</p>
     <div class="btns"><a class="btn" href="#projects">See a project</a><a class="btn ghost" href="mission.html">Our mission</a></div>
-    <div class="facts"><div><b>Open to everyone</b><span>No experience needed</span></div><div><b>Hands-on</b><span>Real projects to build</span></div></div>
+    <div class="facts"><div><b style="--dot:#F26B4F">Open to everyone</b><span>No experience needed</span></div><div><b style="--dot:#4D7CFE">Hands-on</b><span>Real projects to build</span></div></div>
   </div>
   <img class="hero-photo" src="light-up-cards.webp" width="1800" height="1350" alt="Two paper light-up cards: a green flower card and a yellow whale card, each with a glowing LED">
 </div></section>
-<section class="band"><div class="wrap" style="display:flex;flex-direction:column;gap:48px"><h2 style="max-width:760px">A better way to explore STEAM</h2><div class="grid" style="gap:40px"><div style="display:flex;flex-direction:column;gap:8px"><h3>Learn by doing</h3><p class="muted">Every project is hands-on, not a lecture.</p></div><div style="display:flex;flex-direction:column;gap:8px"><h3>Art meets science</h3><p class="muted">Every project mixes creativity with how things work.</p></div><div style="display:flex;flex-direction:column;gap:8px"><h3>Open to everyone</h3><p class="muted">No experience or grades needed. Just bring curiosity.</p></div></div></div></section>
-<section id="projects"><div class="wrap split" style="align-items:center">
-  <img class="proj-photo" src="light-up-flower.webp" width="900" height="1234" alt="A green paper card with a drawn flower and a glowing LED in its center" loading="lazy">
+<section><div class="wrap" style="display:flex;flex-direction:column;gap:40px"><h2 style="max-width:760px">A better way to explore STEAM</h2><div class="grid"><div class="fcard peach"><h3>Learn by doing</h3><p>Every project is hands-on, not a lecture.</p></div><div class="fcard sky"><h3>Art meets science</h3><p>Every project mixes creativity with how things work.</p></div><div class="fcard mint"><h3>Open to everyone</h3><p>No experience or grades needed. Just bring curiosity.</p></div></div></div></section>
+<section id="projects" class="butter"><div class="wrap split" style="align-items:center">
+  <img class="proj-photo" src="workshop-building.webp" width="900" height="1200" alt="A student drawing a pumpkin on a yellow light-up card, with a coin battery and a glowing LED on the table" loading="lazy">
   <div style="display:flex;flex-direction:column;gap:24px"><span class="eyebrow">Example project</span><h2>Light-up cards</h2><p class="lead">Students draw a picture on a card, then build a simple paper circuit behind it. Press the card and an LED lights up the drawing. It mixes art and technology in one project.</p>
   <div class="steps" style="grid-template-columns:1fr"><div class="step"><i>1</i><h3>Draw</h3><p class="muted">Sketch a design and pick where the light goes.</p></div><div class="step"><i>2</i><h3>Build the circuit</h3><p class="muted">Connect a small battery and an LED inside the card.</p></div><div class="step"><i>3</i><h3>Press to light</h3><p class="muted">Close the circuit with a press and watch it glow.</p></div></div></div>
 </div></section>
-<section id="faq" class="band"><div class="wrap split"><h2>Questions from families</h2><div class="faq"><details><summary>Does it really cost nothing?</summary><p>Yes. Every program is free.</p></details><details><summary>Who can join?</summary><p>Everyone is welcome. No experience, grades or background needed. Age groups will be shared with the sign-up details.</p></details><details><summary>When do sign-ups open?</summary><p>Sign-up details are coming soon. Check back here.</p></details></div></div></section>
-<section class=""><div class="wrap" style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:24px">
+<section id="faq" class="sky"><div class="wrap split"><h2>Questions from families</h2><div class="faq"><details><summary>Does it really cost nothing?</summary><p>Yes. Every program is free.</p></details><details><summary>Who can join?</summary><p>Everyone is welcome. No experience, grades or background needed. Age groups will be shared with the sign-up details.</p></details><details><summary>When do sign-ups open?</summary><p>Sign-up details are coming soon. Check back here.</p></details></div></div></section>
+<section class="peach"><div class="wrap" style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:24px">
   <h2 style="font-size:clamp(40px,6vw,72px);max-width:900px">Curious? Come build with us.</h2><p class="lead">Sign-up details are coming soon. Check back here to save a spot.</p><div class="btns" style="justify-content:center"><a class="btn" href="mission.html">Our mission</a><a class="btn ghost" href="founder.html">Meet the founder</a></div></div></section>
 </main>
 <footer class="foot"><div class="wrap">

@@ -84,7 +84,16 @@ h1{letter-spacing:-0.045em}
 .belief{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:4px 24px;padding:22px 0;border-top:1px solid var(--line);align-items:baseline}
 .belief:last-child{border-bottom:1px solid var(--line)}
 .belief h3{font-size:20px}
-img.hero-photo,img.proj-photo{display:block;width:100%;height:auto;border-radius:16px;object-fit:cover}
+img.hero-photo,img.proj-photo,img.wide-photo{display:block;width:100%;height:auto;border-radius:16px;object-fit:cover}
+.peach{background:#FDE2D6}.sky{background:#DCE8FF}.mint{background:#D9F2E6}.lilac{background:#EEDFF8}.butter{background:#FFEFC2}
+.fcard{border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:10px;color:#1A1A1A}
+.fcard p{color:#3D3A36}
+.belief h3{display:flex;align-items:center;gap:12px}
+.belief h3::before{content:"";flex:none;width:14px;height:14px;border-radius:50%;background:var(--dot)}
+.steps .step:nth-child(1) i{background:#F26B4F}.steps .step:nth-child(2) i{background:#4D7CFE}.steps .step:nth-child(3) i{background:#2FA36B}
+.steps .step i{color:#FFFFFF}
+.facts b{display:flex;align-items:center;gap:8px}.facts b::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--dot)}
+.photo-note{font-size:15px;color:var(--muted);margin-top:10px}
 img.proj-photo{max-height:640px}
 @media(max-width:600px){.mosaic{min-height:360px;grid-auto-rows:minmax(90px,1fr)}}</style>
 </head>
@@ -98,7 +107,7 @@ img.proj-photo{max-height:640px}
   <div class="tile portrait" style="background:#FDE7DD"><svg viewBox="0 0 200 240" width="200" height="240" aria-hidden="true"><circle cx="100" cy="92" r="40" fill="none" stroke="currentColor" stroke-width="6"/><path d="M36 210 C36 160 64 140 100 140 C136 140 164 160 164 210" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg></div>
   <div style="display:flex;flex-direction:column;gap:22px"><span class="eyebrow">Meet the founder</span><h1 style="font-size:clamp(44px,7vw,80px)">Tyler Racine</h1><p class="eyebrow" style="font-size:18px;font-weight:500">Founder, All Aboard STEAM</p><p style="font-size:clamp(19px,2vw,22px);line-height:1.5">Tyler started All Aboard STEAM to bring free, hands-on STEAM learning to our community.</p><p class="lead">More about Tyler is coming soon.</p></div>
 </div></section>
-<section class="band"><div class="wrap" style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:24px">
+<section class="mint"><div class="wrap" style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:24px">
   <h2 style="font-size:clamp(40px,6vw,72px);max-width:900px">Curious? Come build with us.</h2><p class="lead">Sign-up details are coming soon.</p><div class="btns" style="justify-content:center"><a class="btn" href="mission.html">Read our mission</a><a class="btn ghost" href="index.html">Back to home</a></div></div></section>
 </main>
 <footer class="foot"><div class="wrap">
