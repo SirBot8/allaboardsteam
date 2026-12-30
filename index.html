@@ -95,41 +95,111 @@ img.hero-photo,img.proj-photo,img.wide-photo{display:block;width:100%;height:aut
 .facts b{display:flex;align-items:center;gap:8px}.facts b::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--dot)}
 .photo-note{font-size:15px;color:var(--muted);margin-top:10px}
 img.proj-photo{max-height:640px}
-@media(max-width:600px){.mosaic{min-height:360px;grid-auto-rows:minmax(90px,1fr)}}</style>
+@media(max-width:600px){.mosaic{min-height:360px;grid-auto-rows:minmax(90px,1fr)}}
+.party{position:relative;justify-self:end;width:100%;max-width:420px;margin-top:28px;background:#fff;border:3px solid #111;border-radius:22px;box-shadow:8px 8px 0 #111;padding:34px 26px 26px;transform:rotate(3deg);display:flex;flex-direction:column;gap:12px;color:#111;
+ background-image:radial-gradient(circle,#FF5A36 0 4px,transparent 5px),radial-gradient(circle,#FFC21A 0 4px,transparent 5px),radial-gradient(circle,#18B26B 0 3.5px,transparent 4.5px),radial-gradient(circle,#FF7EB6 0 4px,transparent 5px);
+ background-size:90px 70px,110px 90px,70px 110px,130px 80px;background-position:10px 8px,60px 40px,30px 60px,90px 20px}
+.party>*:not(.balloons):not(.bonus){position:relative;background:rgba(255,255,255,.88);border-radius:8px}
+.party h3{font-size:26px;font-weight:900;align-self:flex-start;padding:2px 6px}
+.party p{font-size:16px;line-height:1.5;padding:2px 6px}
+.balloons{position:absolute;top:-70px;right:-22px;width:92px;transform:rotate(8deg)}
+.bonus{position:absolute;top:-18px;left:18px;background:#FFC21A;border:3px solid #111;border-radius:999px;padding:4px 14px;font-weight:900;font-size:15px;transform:rotate(-8deg)}
+.partylink{align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:3px solid #111!important;border-radius:999px;background:#FF7EB6!important;color:#111;font-weight:800;text-decoration:none;box-shadow:3px 3px 0 #111}
+.partycall{font-size:14px!important;color:#3B3B3B}
+@media(max-width:700px){.party{justify-self:center;margin-top:60px;transform:rotate(1.5deg)}.balloons{right:-6px;width:76px}}
+
+.stickers .s4{position:absolute;width:70px;top:42%;right:-30px;transform:rotate(-18deg)}
+@media(max-width:600px){.stickers .s4{right:-8px;width:54px}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&amp;display=swap" rel="stylesheet">
+<style>
+:root,body{--bg:#FFF8EC;--ink:#111;--muted:#3B3B3B;--line:#111;--btn:#111;--btnink:#fff;--hw:800;--font:'Archivo',system-ui,sans-serif}
+h1{font-weight:900;text-transform:none}
+.btn{border:3px solid #111!important;box-shadow:4px 4px 0 #111}.btn.ghost{background:#fff}
+.photo-wrap{position:relative}
+img.hero-photo{border:3px solid #111;box-shadow:10px 10px 0 #111;transform:rotate(-2deg)}
+.stickers .s1{position:absolute;width:90px;top:-34px;right:-18px;transform:rotate(12deg)}
+.stickers .s2{position:absolute;width:56px;bottom:-22px;left:-20px}
+.stickers .s3{position:absolute;width:150px;bottom:-36px;right:40px}
+.badge{position:absolute;top:24px;left:-26px;background:#2E5BFF;color:#fff;font-weight:800;font-size:17px;line-height:1.1;padding:14px 18px;border:3px solid #111;border-radius:999px;transform:rotate(-10deg);box-shadow:4px 4px 0 #111;text-align:center}
+.facts{border-top:3px solid #111}.facts b::before{border:2px solid #111;width:14px;height:14px}
+.marquee{background:#111;color:#FFC21A;overflow:hidden;border-block:3px solid #111;padding:16px 0}
+.marquee .track{display:flex;gap:28px;width:max-content;font-weight:800;font-size:28px;white-space:nowrap}
+.marquee .dot{color:#FF5A36}
+@media(prefers-reduced-motion:no-preference){.marquee .track{animation:slide 30s linear infinite}@keyframes slide{to{transform:translateX(-50%)}}}
+.fcard{border:3px solid #111;box-shadow:6px 6px 0 #111}
+.fcard.peach{background:#FF5A36;color:#fff;transform:rotate(-1.5deg)}.fcard.peach p{color:#fff}
+.fcard.sky{background:#2E5BFF;color:#fff;transform:rotate(1deg)}.fcard.sky p{color:#fff}
+.fcard.mint{background:#18B26B;color:#fff;transform:rotate(-.5deg)}.fcard.mint p{color:#fff}
+#visit{background:#2E5BFF;color:#fff}#visit .lead,#visit .eyebrow{color:#E6ECFF!important}
+#visit .btn{background:#FFC21A;color:#111}
+#visit .card{border:3px solid #111;box-shadow:8px 8px 0 #111;transform:rotate(1.5deg)}
+#projects{background:#FFC21A}
+img.proj-photo{border:3px solid #111;box-shadow:-10px 10px 0 #111;transform:rotate(1.5deg)}
+.steps .step i{border:2px solid #111}
+#faq{background:#FFD9EA}.faq details{border-color:#111}
+.peach{background:#FF5A36;color:#fff}.peach .lead{color:#fff}.peach .btn{background:#FFC21A;color:#111}
+@media(max-width:600px){.badge{left:8px;top:8px;font-size:14px}.stickers .s1{width:64px;right:-6px}}
+
+.pagehero{background:#FFC21A;position:relative;overflow:hidden;border-bottom:3px solid #111}
+.pagehero .deco{position:absolute;right:3%;top:16%;width:110px;transform:rotate(14deg)}
+.pagehero:not(.blue) .wrap{padding-right:220px}
+.pagehero .deco2{position:absolute;right:5%;top:58%;width:72px}
+@media(max-width:900px){.pagehero:not(.blue){padding-top:110px!important}.pagehero:not(.blue) .wrap{padding-right:24px}.pagehero .deco{width:60px;top:22px;right:20px}.pagehero .deco2{width:44px;top:30px;right:96px}}
+img.wide-photo{border:3px solid #111;box-shadow:10px 10px 0 #111;transform:rotate(1.5deg)}
+.belief{border-color:#111!important}.belief h3::before{width:18px;height:18px;border:2px solid #111}
+section.whysteam{background:#2E5BFF;color:#fff}section.whysteam .muted{color:#E6ECFF}
+.founder-photo{border:3px solid #111!important;box-shadow:10px 10px 0 #111,0 0 0 0 #fff!important;transform:rotate(-2deg)}
+.hero .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pagehero:not(.blue){background:#14213D;color:#fff}.pagehero:not(.blue) svg{filter:drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff)}.pagehero:not(.blue) .eyebrow{color:#fff!important}
+.pagehero.blue{background:#0E9488;color:#fff}.pagehero.blue .eyebrow,.pagehero.blue .lead,.pagehero.blue p{color:#fff!important}
+.fcard.pink{background:#FF7EB6;color:#111;transform:rotate(1.5deg)}.fcard.pink p{color:#111}
+.feats .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1000px){.feats .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.feats .grid{grid-template-columns:1fr}}
+section.mint{background:#F3E9D6;color:#111;border-top:3px solid #111}section.mint .lead{color:#3B3B3B}section.mint .btn{background:#FFC21A;color:#111}section.mint .btn.ghost{background:#fff;color:#111}
+.peach{border-top:3px solid #111}
+section.peach{background:#F3E9D6!important;color:#111!important}section.peach .lead{color:#3B3B3B!important}section.peach .lead a{color:#111}section.peach .btn{background:#FFC21A;color:#111}section.peach .btn.ghost{background:#fff;color:#111}
+</style>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="index.html"><svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#1A1A1A"/><path d="M14.5 35 L24 13 L33.5 35" fill="none" stroke="#F3F0EA" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.3 27 H29.7" stroke="#F3F0EA" stroke-width="3.2" stroke-linecap="round"/></svg><span>All Aboard STEAM</span></a>
-  <nav class="menu" aria-label="Main"><a href="index.html" class="on" aria-current="page">Home</a><a href="mission.html">Our mission</a><a href="founder.html">Founder</a></nav>
+  <nav class="menu" aria-label="Main"><a href="index.html" class="on" aria-current="page">Home</a><a href="mission.html">Our Mission</a><a href="founder.html">Founder</a></nav>
 </div></header>
 <main>
-<section style="padding-top:48px"><div class="wrap split" style="align-items:center">
+<section class="hero" style="padding-top:48px"><div class="wrap split" style="align-items:center">
   <div style="display:flex;flex-direction:column;gap:24px">
     <h1>Hands-on STEAM for every kid, free</h1>
-    <p class="lead">Science, technology, engineering, art and math, taught through real projects students build themselves. Open to everyone. I bring every project to your organization.</p>
-    <div class="btns"><a class="btn" href="#projects">See a project</a><a class="btn ghost" href="mission.html">Our mission</a></div>
-    <div class="facts"><div><b style="--dot:#F26B4F">Open to everyone</b><span>No experience needed</span></div><div><b style="--dot:#4D7CFE">Hands-on</b><span>Real projects to build</span></div><div><b style="--dot:#2FA36B">We come to you</b><span>At your organization</span></div></div>
+    <p class="lead">Science, technology, engineering, art and math, taught through real projects students build themselves. Open to everyone. We bring every project to your organization.</p>
+    <div class="btns"><a class="btn" href="#projects">See a project</a><a class="btn ghost" href="mission.html">Our Mission</a></div>
+    <div class="facts"><div><b style="--dot:#F26B4F">Open to everyone</b><span>No experience needed</span></div><div><b style="--dot:#4D7CFE">Hands-on</b><span>Real projects to build</span></div><div><b style="--dot:#2FA36B">We come to you</b><span>At your organization</span></div><div><b style="--dot:#FFC21A">Easy to join</b><span>Just send an email</span></div></div>
   </div>
-  <img class="hero-photo" src="light-up-cards.webp" width="1800" height="1350" alt="Two paper light-up cards: a green flower card and a yellow whale card, each with a glowing LED">
+  <div class="photo-wrap"><div class="stickers" aria-hidden="true">
+<svg class="s1" viewBox="0 0 100 100"><path d="M50 6 L58 6 L60 18 L70 22 L79 14 L86 21 L78 30 L82 40 L94 42 V58 L82 60 L78 70 L86 79 L79 86 L70 78 L60 82 L58 94 H42 L40 82 L30 78 L21 86 L14 79 L22 70 L18 60 L6 58 V42 L18 40 L22 30 L14 21 L21 14 L30 22 L40 18 L42 6 Z" fill="#2E5BFF" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="50" cy="50" r="14" fill="#fff" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg class="s2" viewBox="0 0 90 110"><path d="M30 6 H60 M36 6 V40 L10 92 C6 100 12 106 20 106 H70 C78 106 84 100 80 92 L54 40 V6" fill="#fff" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M22 70 H68 L80 92 C84 100 78 106 70 106 H20 C12 106 6 100 10 92 Z" fill="#18B26B" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="38" cy="86" r="5" fill="#fff"/><circle cx="54" cy="80" r="3.5" fill="#fff"/></svg>
+<svg class="s3" viewBox="0 0 170 44"><rect x="4" y="6" width="160" height="32" rx="4" fill="#FFC21A" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M20 6 V20 M36 6 V16 M52 6 V20 M68 6 V16 M84 6 V20 M100 6 V16 M116 6 V20 M132 6 V16 M148 6 V20" stroke="#111" stroke-width="3" stroke-linecap="round"/></svg>
+<svg class="s4" viewBox="0 0 40 130"><rect x="12" y="40" width="16" height="84" rx="8" fill="#FF7EB6" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><rect x="10" y="30" width="20" height="14" fill="#fff" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M10 30 C10 14 20 4 20 4 C20 4 30 14 30 30 Z" fill="#FF5A36" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg><span class="badge">We come<br>to you!</span></div><img class="hero-photo" src="light-up-cards.webp" width="1800" height="1350" alt="Two paper light-up cards: a green flower card and a yellow whale card, each with a glowing LED"></div>
 </div></section>
-<section><div class="wrap" style="display:flex;flex-direction:column;gap:40px"><h2 style="max-width:760px">A better way to explore STEAM</h2><div class="grid"><div class="fcard peach"><h3>Learn by doing</h3><p>Every project is hands-on, not a lecture.</p></div><div class="fcard sky"><h3>Art meets science</h3><p>Every project mixes creativity with how things work.</p></div><div class="fcard mint"><h3>Open to everyone</h3><p>No experience or grades needed. Just bring curiosity.</p></div></div></div></section>
+<div class="marquee" aria-hidden="true"><div class="track"><span>Science</span><span class="dot">●</span><span>Technology</span><span class="dot">●</span><span>Engineering</span><span class="dot">●</span><span>Art</span><span class="dot">●</span><span>Math</span><span class="dot">●</span><span>Science</span><span class="dot">●</span><span>Technology</span><span class="dot">●</span><span>Engineering</span><span class="dot">●</span><span>Art</span><span class="dot">●</span><span>Math</span><span class="dot">●</span><span>Science</span><span class="dot">●</span><span>Technology</span><span class="dot">●</span><span>Engineering</span><span class="dot">●</span><span>Art</span><span class="dot">●</span><span>Math</span><span class="dot">●</span><span>Science</span><span class="dot">●</span><span>Technology</span><span class="dot">●</span><span>Engineering</span><span class="dot">●</span><span>Art</span><span class="dot">●</span><span>Math</span><span class="dot">●</span></div></div>
+<section class="feats"><div class="wrap" style="display:flex;flex-direction:column;gap:40px"><h2 style="max-width:760px">A better way to explore STEAM</h2><div class="grid"><div class="fcard pink"><h3>We come to you</h3><p>We bring every project to your organization.</p></div><div class="fcard peach"><h3>Hands-on from the start</h3><p>Kids build a real project, not a worksheet.</p></div><div class="fcard sky"><h3>One project, start to finish</h3><p>Each kid builds something that works, like a light-up card.</p></div><div class="fcard mint"><h3>Fits any group</h3><p>All abilities, no experience needed.</p></div></div></div></section>
 <section id="visit" class="lilac"><div class="wrap split" style="align-items:center">
-  <div style="display:flex;flex-direction:column;gap:16px"><span class="eyebrow" style="color:#5C5852">How it works</span><h2>I bring STEAM to your organization</h2><p class="lead" style="color:#3D3A36">All Aboard STEAM comes to you. I bring a hands-on project and lead the session at your organization, so your group can build, test and create together.</p><div class="btns"><a class="btn" href="mailto:tyleraracine@gmail.com?subject=All%20Aboard%20STEAM%20visit">Invite me to your group</a></div></div>
-  <div class="card" style="background:#FFFFFF;gap:14px"><h3>Birthday parties too</h3><p class="muted">I can also bring a project to a birthday party. Parties are a fun extra, while my main focus is bringing STEAM to organizations in our community.</p><p style="font-weight:600">Email tyleraracine@gmail.com or call (805) 618-5533 to ask.</p></div>
+  <div style="display:flex;flex-direction:column;gap:16px"><span class="eyebrow" style="color:#5C5852">How it works</span><h2>We bring STEAM to your organization</h2><p class="lead" style="color:#3D3A36">All Aboard STEAM comes to you. We bring a hands-on project and lead the session at your organization, so your group can build, test and create together.</p><div class="btns"><a class="btn" href="mailto:tyleraracine@gmail.com?subject=All%20Aboard%20STEAM%20visit">Invite us to your group</a></div></div>
+  <div class="party"><svg class="balloons" viewBox="0 0 120 150" aria-hidden="true"><path d="M40 78 C42 100 34 118 44 146" fill="none" stroke="#111" stroke-width="2.5"/><path d="M78 72 C74 98 86 120 76 146" fill="none" stroke="#111" stroke-width="2.5"/><ellipse cx="40" cy="44" rx="30" ry="36" fill="#FF5A36" stroke="#111" stroke-width="4"/><path d="M34 80 L46 80 L40 72 Z" fill="#FF5A36" stroke="#111" stroke-width="3" stroke-linejoin="round"/><ellipse cx="80" cy="40" rx="28" ry="33" fill="#2E5BFF" stroke="#111" stroke-width="4"/><path d="M74 73 L86 73 L80 66 Z" fill="#2E5BFF" stroke="#111" stroke-width="3" stroke-linejoin="round"/><path d="M26 30 C28 22 34 18 40 18" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M68 26 C70 19 75 16 80 16" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg><span class="bonus">Bonus!</span><h3>Birthday parties too</h3><p>We can also bring a project to a birthday party. Parties are a fun extra, while our main focus is bringing STEAM to organizations in our community.</p><a class="partylink" href="mailto:tyleraracine@gmail.com?subject=Birthday%20party%20with%20All%20Aboard%20STEAM">Book a party by email</a><p class="partycall">Or call (805) 618-5533</p></div>
 </div></section>
 <section id="projects" class="butter"><div class="wrap split" style="align-items:center">
   <img class="proj-photo" src="workshop-building.webp" width="900" height="1200" alt="A student drawing a pumpkin on a yellow light-up card, with a coin battery and a glowing LED on the table" loading="lazy">
   <div style="display:flex;flex-direction:column;gap:24px"><span class="eyebrow">Example project</span><h2>Light-up cards</h2><p class="lead">Students draw a picture on a card, then build a simple paper circuit behind it. Press the card and an LED lights up the drawing. It mixes art and technology in one project.</p>
   <div class="steps" style="grid-template-columns:1fr"><div class="step"><i>1</i><h3>Draw</h3><p class="muted">Sketch a design and pick where the light goes.</p></div><div class="step"><i>2</i><h3>Build the circuit</h3><p class="muted">Connect a small battery and an LED inside the card.</p></div><div class="step"><i>3</i><h3>Press to light</h3><p class="muted">Close the circuit with a press and watch it glow.</p></div></div></div>
 </div></section>
-<section id="faq" class="sky"><div class="wrap split"><h2>Questions from families</h2><div class="faq"><details><summary>Does it really cost nothing?</summary><p>Yes. Every program is free.</p></details><details><summary>Can you come to our organization?</summary><p>Yes. I bring the project to your organization and lead the session there. Email or call to set up a visit.</p></details><details><summary>Do you do birthday parties?</summary><p>Yes, I can bring a project to a birthday party too. My main focus is working with organizations, but parties are welcome.</p></details><details><summary>Who can join?</summary><p>Everyone is welcome. No experience, grades or background needed. Age groups will be shared with the sign-up details.</p></details><details><summary>When do sign-ups open?</summary><p>Sign-up details are coming soon. Until then, email tyleraracine@gmail.com or call (805) 618-5533 with any questions.</p></details><details><summary>How do I get in touch?</summary><p>Email tyleraracine@gmail.com or call (805) 618-5533.</p></details></div></div></section>
+<section id="faq" class="sky"><div class="wrap split"><h2>Questions from families</h2><div class="faq"><details><summary>Does it really cost nothing?</summary><p>Yes. Every program is free.</p></details><details><summary>Can you come to our organization?</summary><p>Yes. We bring the project to your organization and lead the session there. Email or call to set up a visit.</p></details><details><summary>Do you do birthday parties?</summary><p>Yes, we can bring a project to a birthday party too. Our main focus is working with organizations, but parties are welcome.</p></details><details><summary>Who can join?</summary><p>Everyone is welcome. No experience, grades or background needed.</p></details><details><summary>How do I sign up?</summary><p>Just email us at <a href="mailto:tyleraracine@gmail.com">tyleraracine@gmail.com</a>. Anyone can sign up that way. You can also call (805) 618-5533 with questions.</p></details><details><summary>How do I get in touch?</summary><p>Email tyleraracine@gmail.com or call (805) 618-5533.</p></details></div></div></section>
 <section class="peach"><div class="wrap" style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:24px">
-  <h2 style="font-size:clamp(40px,6vw,72px);max-width:900px">Curious? Come build with us.</h2><p class="lead">Sign-up details are coming soon. Questions? Email tyleraracine@gmail.com or call (805) 618-5533.</p><div class="btns" style="justify-content:center"><a class="btn" href="mailto:tyleraracine@gmail.com">Email Tyler</a><a class="btn ghost" href="founder.html">Meet the founder</a></div></div></section>
+  <h2 style="font-size:clamp(40px,6vw,72px);max-width:900px">Curious? Come build with us.</h2><p class="lead">Anyone can sign up by emailing us at <a href="mailto:tyleraracine@gmail.com">tyleraracine@gmail.com</a>. Questions? Call (805) 618-5533.</p><div class="btns" style="justify-content:center"><a class="btn" href="mailto:tyleraracine@gmail.com?subject=Sign%20up%20for%20All%20Aboard%20STEAM">Sign up by email</a><a class="btn ghost" href="founder.html">Meet the founder</a></div></div></section>
 </main>
 <footer class="foot"><div class="wrap">
   <div class="fcols">
     <div class="fcol" style="max-width:320px"><div class="brand"><svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#F3F0EA"/><path d="M14.5 35 L24 13 L33.5 35" fill="none" stroke="#1A1A1A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.3 27 H29.7" stroke="#1A1A1A" stroke-width="3.2" stroke-linecap="round"/></svg><span>All Aboard STEAM</span></div><span>Hands-on STEAM programs for students, open to everyone.</span></div>
-    <div class="fcol"><b>Explore</b><a href="index.html">Home</a><a href="mission.html">Our mission</a><a href="founder.html">Founder</a></div>
+    <div class="fcol"><b>Explore</b><a href="index.html">Home</a><a href="mission.html">Our Mission</a><a href="founder.html">Founder</a></div>
     <div class="fcol"><b>Contact</b><span>Cell: <a href="tel:+18056185533">(805) 618-5533</a></span><span>Email: <a href="mailto:tyleraracine@gmail.com">tyleraracine@gmail.com</a></span></div>
   </div>
   <div class="fbase"><span>© 2026 All Aboard STEAM</span><span>allaboardsteam.org</span></div>

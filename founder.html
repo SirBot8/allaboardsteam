@@ -96,16 +96,66 @@ img.hero-photo,img.proj-photo,img.wide-photo{display:block;width:100%;height:aut
 .photo-note{font-size:15px;color:var(--muted);margin-top:10px}
 img.proj-photo{max-height:640px}
 @media(max-width:600px){.mosaic{min-height:360px;grid-auto-rows:minmax(90px,1fr)}}</style>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&amp;display=swap" rel="stylesheet">
+<style>
+:root,body{--bg:#FFF8EC;--ink:#111;--muted:#3B3B3B;--line:#111;--btn:#111;--btnink:#fff;--hw:800;--font:'Archivo',system-ui,sans-serif}
+h1{font-weight:900;text-transform:none}
+.btn{border:3px solid #111!important;box-shadow:4px 4px 0 #111}.btn.ghost{background:#fff}
+.photo-wrap{position:relative}
+img.hero-photo{border:3px solid #111;box-shadow:10px 10px 0 #111;transform:rotate(-2deg)}
+.stickers .s1{position:absolute;width:90px;top:-34px;right:-18px;transform:rotate(12deg)}
+.stickers .s2{position:absolute;width:56px;bottom:-22px;left:-20px}
+.stickers .s3{position:absolute;width:150px;bottom:-36px;right:40px}
+.badge{position:absolute;top:24px;left:-26px;background:#2E5BFF;color:#fff;font-weight:800;font-size:17px;line-height:1.1;padding:14px 18px;border:3px solid #111;border-radius:999px;transform:rotate(-10deg);box-shadow:4px 4px 0 #111;text-align:center}
+.facts{border-top:3px solid #111}.facts b::before{border:2px solid #111;width:14px;height:14px}
+.marquee{background:#111;color:#FFC21A;overflow:hidden;border-block:3px solid #111;padding:16px 0}
+.marquee .track{display:flex;gap:28px;width:max-content;font-weight:800;font-size:28px;white-space:nowrap}
+.marquee .dot{color:#FF5A36}
+@media(prefers-reduced-motion:no-preference){.marquee .track{animation:slide 30s linear infinite}@keyframes slide{to{transform:translateX(-50%)}}}
+.fcard{border:3px solid #111;box-shadow:6px 6px 0 #111}
+.fcard.peach{background:#FF5A36;color:#fff;transform:rotate(-1.5deg)}.fcard.peach p{color:#fff}
+.fcard.sky{background:#2E5BFF;color:#fff;transform:rotate(1deg)}.fcard.sky p{color:#fff}
+.fcard.mint{background:#18B26B;color:#fff;transform:rotate(-.5deg)}.fcard.mint p{color:#fff}
+#visit{background:#2E5BFF;color:#fff}#visit .lead,#visit .eyebrow{color:#E6ECFF!important}
+#visit .btn{background:#FFC21A;color:#111}
+#visit .card{border:3px solid #111;box-shadow:8px 8px 0 #111;transform:rotate(1.5deg)}
+#projects{background:#FFC21A}
+img.proj-photo{border:3px solid #111;box-shadow:-10px 10px 0 #111;transform:rotate(1.5deg)}
+.steps .step i{border:2px solid #111}
+#faq{background:#FFD9EA}.faq details{border-color:#111}
+.peach{background:#FF5A36;color:#fff}.peach .lead{color:#fff}.peach .btn{background:#FFC21A;color:#111}
+@media(max-width:600px){.badge{left:8px;top:8px;font-size:14px}.stickers .s1{width:64px;right:-6px}}
+
+.pagehero{background:#FFC21A;position:relative;overflow:hidden;border-bottom:3px solid #111}
+.pagehero .deco{position:absolute;right:3%;top:16%;width:110px;transform:rotate(14deg)}
+.pagehero:not(.blue) .wrap{padding-right:220px}
+.pagehero .deco2{position:absolute;right:5%;top:58%;width:72px}
+@media(max-width:900px){.pagehero:not(.blue){padding-top:110px!important}.pagehero:not(.blue) .wrap{padding-right:24px}.pagehero .deco{width:60px;top:22px;right:20px}.pagehero .deco2{width:44px;top:30px;right:96px}}
+img.wide-photo{border:3px solid #111;box-shadow:10px 10px 0 #111;transform:rotate(1.5deg)}
+.belief{border-color:#111!important}.belief h3::before{width:18px;height:18px;border:2px solid #111}
+section.whysteam{background:#2E5BFF;color:#fff}section.whysteam .muted{color:#E6ECFF}
+.founder-photo{border:3px solid #111!important;box-shadow:10px 10px 0 #111,0 0 0 0 #fff!important;transform:rotate(-2deg)}
+.hero .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pagehero:not(.blue){background:#14213D;color:#fff}.pagehero:not(.blue) svg{filter:drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff)}.pagehero:not(.blue) .eyebrow{color:#fff!important}
+.pagehero.blue{background:#0E9488;color:#fff}.pagehero.blue .eyebrow,.pagehero.blue .lead,.pagehero.blue p{color:#fff!important}
+.fcard.pink{background:#FF7EB6;color:#111;transform:rotate(1.5deg)}.fcard.pink p{color:#111}
+.feats .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1000px){.feats .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.feats .grid{grid-template-columns:1fr}}
+section.mint{background:#F3E9D6;color:#111;border-top:3px solid #111}section.mint .lead{color:#3B3B3B}section.mint .btn{background:#FFC21A;color:#111}section.mint .btn.ghost{background:#fff;color:#111}
+.peach{border-top:3px solid #111}
+section.peach{background:#F3E9D6!important;color:#111!important}section.peach .lead{color:#3B3B3B!important}section.peach .lead a{color:#111}section.peach .btn{background:#FFC21A;color:#111}section.peach .btn.ghost{background:#fff;color:#111}
+</style>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="index.html"><svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#1A1A1A"/><path d="M14.5 35 L24 13 L33.5 35" fill="none" stroke="#F3F0EA" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.3 27 H29.7" stroke="#F3F0EA" stroke-width="3.2" stroke-linecap="round"/></svg><span>All Aboard STEAM</span></a>
-  <nav class="menu" aria-label="Main"><a href="index.html">Home</a><a href="mission.html">Our mission</a><a href="founder.html" class="on" aria-current="page">Founder</a></nav>
+  <nav class="menu" aria-label="Main"><a href="index.html">Home</a><a href="mission.html">Our Mission</a><a href="founder.html" class="on" aria-current="page">Founder</a></nav>
 </div></header>
 <main>
-<section><div class="wrap split" style="align-items:center">
-  <img src="founder-tyler-2.webp" width="600" height="600" alt="Tyler Racine, founder of All Aboard STEAM" style="display:block;width:100%;max-width:340px;height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;justify-self:center;box-shadow:0 0 0 10px #FDE2D6">
-  <div style="display:flex;flex-direction:column;gap:22px"><span class="eyebrow">Meet the founder</span><h1 style="font-size:clamp(44px,7vw,80px)">Tyler Racine</h1><p class="eyebrow" style="font-size:18px;font-weight:500">Founder, All Aboard STEAM</p><p style="font-size:clamp(18px,2vw,20px);line-height:1.65">A lifelong passion for science, technology, engineering, arts, and mathematics has driven me to seek ways to share that knowledge with the community that has welcomed me since my arrival in Santa Barbara.</p><p style="font-size:clamp(18px,2vw,20px);line-height:1.65">Drawing on the technical skills and design thinking developed through my time in the Dos Pueblos Engineering Academy, I created my own STEAM course with the goal of making these disciplines accessible and engaging for anyone with a curiosity to learn.</p><p style="font-size:clamp(18px,2vw,20px);line-height:1.65">It is my belief that education is most meaningful when it is passed forward, and this initiative represents my commitment to doing exactly that.</p></div>
+<section class="pagehero blue"><div class="wrap split" style="align-items:center">
+  <img class="founder-photo" src="founder-tyler-2.webp" width="600" height="600" alt="Tyler Racine, founder of All Aboard STEAM" style="display:block;width:100%;max-width:340px;height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;justify-self:center;box-shadow:0 0 0 10px #FDE2D6">
+  <div style="display:flex;flex-direction:column;gap:22px"><span class="eyebrow">Meet the founder</span><h1 style="font-size:clamp(44px,7vw,80px)">Tyler Racine</h1><p class="eyebrow" style="font-size:18px;font-weight:500">Founder, All Aboard STEAM</p><p style="font-size:clamp(18px,2vw,20px);line-height:1.65">A lifelong passion for science, technology, engineering, arts, and mathematics has driven us to seek ways to share that knowledge with the community that has welcomed us since our arrival in Santa Barbara.</p><p style="font-size:clamp(18px,2vw,20px);line-height:1.65">Drawing on the technical skills and design thinking developed through our time in the Dos Pueblos Engineering Academy, we created our own STEAM course with the goal of making these disciplines accessible and engaging for anyone with a curiosity to learn.</p><p style="font-size:clamp(18px,2vw,20px);line-height:1.65">It is our belief that education is most meaningful when it is passed forward, and this initiative represents our commitment to doing exactly that.</p></div>
 </div></section>
 <section class="mint"><div class="wrap" style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:24px">
   <h2 style="font-size:clamp(40px,6vw,72px);max-width:900px">Get in touch</h2><p class="lead">Questions about the program? Email tyleraracine@gmail.com or call (805) 618-5533.</p><div class="btns" style="justify-content:center"><a class="btn" href="mailto:tyleraracine@gmail.com">Email Tyler</a><a class="btn ghost" href="tel:+18056185533">Call Tyler</a></div></div></section>
@@ -113,7 +163,7 @@ img.proj-photo{max-height:640px}
 <footer class="foot"><div class="wrap">
   <div class="fcols">
     <div class="fcol" style="max-width:320px"><div class="brand"><svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#F3F0EA"/><path d="M14.5 35 L24 13 L33.5 35" fill="none" stroke="#1A1A1A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.3 27 H29.7" stroke="#1A1A1A" stroke-width="3.2" stroke-linecap="round"/></svg><span>All Aboard STEAM</span></div><span>Hands-on STEAM programs for students, open to everyone.</span></div>
-    <div class="fcol"><b>Explore</b><a href="index.html">Home</a><a href="mission.html">Our mission</a><a href="founder.html">Founder</a></div>
+    <div class="fcol"><b>Explore</b><a href="index.html">Home</a><a href="mission.html">Our Mission</a><a href="founder.html">Founder</a></div>
     <div class="fcol"><b>Contact</b><span>Cell: <a href="tel:+18056185533">(805) 618-5533</a></span><span>Email: <a href="mailto:tyleraracine@gmail.com">tyleraracine@gmail.com</a></span></div>
   </div>
   <div class="fbase"><span>© 2026 All Aboard STEAM</span><span>allaboardsteam.org</span></div>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Our mission | All Aboard STEAM</title>
+<title>Our Mission | All Aboard STEAM</title>
 <meta name="description" content="Why All Aboard STEAM exists: free, hands-on STEAM learning for every kid in our community.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -95,25 +95,104 @@ img.hero-photo,img.proj-photo,img.wide-photo{display:block;width:100%;height:aut
 .facts b{display:flex;align-items:center;gap:8px}.facts b::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--dot)}
 .photo-note{font-size:15px;color:var(--muted);margin-top:10px}
 img.proj-photo{max-height:640px}
-@media(max-width:600px){.mosaic{min-height:360px;grid-auto-rows:minmax(90px,1fr)}}</style>
+@media(max-width:600px){.mosaic{min-height:360px;grid-auto-rows:minmax(90px,1fr)}}
+section.believe{background:#EEE6FF;border-top:3px solid #111}
+.squig2{display:block;width:200px;height:16px;margin-top:8px}
+.bgrid{display:grid;gap:28px;grid-template-columns:repeat(3,minmax(0,1fr));max-width:1000px}
+.bcard{border:3px solid #111;border-radius:20px;box-shadow:6px 6px 0 #111;padding:24px 20px;display:flex;flex-direction:column;gap:10px;min-height:240px}
+.bcard:nth-child(odd){transform:rotate(-1.5deg)}.bcard:nth-child(even){transform:rotate(1.5deg) translateY(14px)}
+.bcard h3{font-size:21px;font-weight:800;line-height:1.2}.bcard p{font-size:16px;line-height:1.45;color:inherit;opacity:.95}
+.bicon{display:inline-flex;width:72px;height:72px;border-radius:50%;background:rgba(255,255,255,.35);border:3px solid #111;align-items:center;justify-content:center;margin-bottom:6px}
+.whysteam2{background:#2E5BFF;color:#fff;border-top:3px solid #111}
+.tiles{display:grid;gap:16px;grid-template-columns:repeat(5,minmax(0,1fr))}
+.tile2{position:relative;border:3px solid #111;border-radius:18px;box-shadow:6px 6px 0 #111;padding:18px 10px 16px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
+.tile2 b{font-size:clamp(56px,8vw,104px);font-weight:900;line-height:1}
+.tile2 span{font-size:clamp(13px,1.4vw,16px);font-weight:700}
+.tile2.art{transform:rotate(-4deg) scale(1.06);z-index:1}
+.tile2 em{position:absolute;top:-20px;left:50%;margin-left:-34px;width:68px;text-align:center;font-style:normal;background:#FFC21A;color:#111;border:3px solid #111;border-radius:999px;padding:4px 12px;font-weight:800;font-size:15px;transform:rotate(-6deg)}
+.tiles{padding-top:16px}
+.steamtext{font-size:18px;line-height:1.6;color:#E6ECFF}
+@media(max-width:800px){.bgrid{grid-template-columns:1fr;max-width:420px}.bcard:nth-child(even){transform:rotate(1.5deg)}}
+@media(max-width:640px){.tiles{gap:8px}.tile2{padding:12px 4px;border-radius:12px;box-shadow:4px 4px 0 #111}.tile2 span{font-size:11px}.tile2 em{font-size:11px;width:52px;margin-left:-26px;padding:3px 4px}}
+
+.story{padding-block:clamp(72px,9vw,120px)}
+.storycard{background:#fff;border:3px solid #111;border-radius:20px;box-shadow:8px 8px 0 #111;padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;gap:16px;transform:rotate(-1deg)}
+.storycard p{margin:0}
+.polaroid2{position:relative;margin:0;background:#fff;padding:14px 14px 64px;border:3px solid #111;box-shadow:8px 8px 0 #111;transform:rotate(2.5deg)}
+.polaroid2::before{content:"";position:absolute;top:-16px;left:50%;width:120px;height:30px;margin-left:-60px;background:rgba(255,194,26,.85);border:2px solid rgba(17,17,17,.25);transform:rotate(-4deg)}
+.polaroid2 img.wide-photo{border:0!important;box-shadow:none!important;transform:none!important;border-radius:2px}
+.polaroid2 figcaption{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-family:'Caveat',cursive;font-weight:700;font-size:30px;color:#111}
+@media(max-width:700px){.storycard,.polaroid2{transform:none}.polaroid2{margin-top:20px;padding-bottom:56px}.polaroid2 figcaption{font-size:26px}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&amp;display=swap" rel="stylesheet">
+<style>
+:root,body{--bg:#FFF8EC;--ink:#111;--muted:#3B3B3B;--line:#111;--btn:#111;--btnink:#fff;--hw:800;--font:'Archivo',system-ui,sans-serif}
+h1{font-weight:900;text-transform:none}
+.btn{border:3px solid #111!important;box-shadow:4px 4px 0 #111}.btn.ghost{background:#fff}
+.photo-wrap{position:relative}
+img.hero-photo{border:3px solid #111;box-shadow:10px 10px 0 #111;transform:rotate(-2deg)}
+.stickers .s1{position:absolute;width:90px;top:-34px;right:-18px;transform:rotate(12deg)}
+.stickers .s2{position:absolute;width:56px;bottom:-22px;left:-20px}
+.stickers .s3{position:absolute;width:150px;bottom:-36px;right:40px}
+.badge{position:absolute;top:24px;left:-26px;background:#2E5BFF;color:#fff;font-weight:800;font-size:17px;line-height:1.1;padding:14px 18px;border:3px solid #111;border-radius:999px;transform:rotate(-10deg);box-shadow:4px 4px 0 #111;text-align:center}
+.facts{border-top:3px solid #111}.facts b::before{border:2px solid #111;width:14px;height:14px}
+.marquee{background:#111;color:#FFC21A;overflow:hidden;border-block:3px solid #111;padding:16px 0}
+.marquee .track{display:flex;gap:28px;width:max-content;font-weight:800;font-size:28px;white-space:nowrap}
+.marquee .dot{color:#FF5A36}
+@media(prefers-reduced-motion:no-preference){.marquee .track{animation:slide 30s linear infinite}@keyframes slide{to{transform:translateX(-50%)}}}
+.fcard{border:3px solid #111;box-shadow:6px 6px 0 #111}
+.fcard.peach{background:#FF5A36;color:#fff;transform:rotate(-1.5deg)}.fcard.peach p{color:#fff}
+.fcard.sky{background:#2E5BFF;color:#fff;transform:rotate(1deg)}.fcard.sky p{color:#fff}
+.fcard.mint{background:#18B26B;color:#fff;transform:rotate(-.5deg)}.fcard.mint p{color:#fff}
+#visit{background:#2E5BFF;color:#fff}#visit .lead,#visit .eyebrow{color:#E6ECFF!important}
+#visit .btn{background:#FFC21A;color:#111}
+#visit .card{border:3px solid #111;box-shadow:8px 8px 0 #111;transform:rotate(1.5deg)}
+#projects{background:#FFC21A}
+img.proj-photo{border:3px solid #111;box-shadow:-10px 10px 0 #111;transform:rotate(1.5deg)}
+.steps .step i{border:2px solid #111}
+#faq{background:#FFD9EA}.faq details{border-color:#111}
+.peach{background:#FF5A36;color:#fff}.peach .lead{color:#fff}.peach .btn{background:#FFC21A;color:#111}
+@media(max-width:600px){.badge{left:8px;top:8px;font-size:14px}.stickers .s1{width:64px;right:-6px}}
+
+.pagehero{background:#FFC21A;position:relative;overflow:hidden;border-bottom:3px solid #111}
+.pagehero .deco{position:absolute;right:3%;top:16%;width:110px;transform:rotate(14deg)}
+.pagehero:not(.blue) .wrap{padding-right:220px}
+.pagehero .deco2{position:absolute;right:5%;top:58%;width:72px}
+@media(max-width:900px){.pagehero:not(.blue){padding-top:110px!important}.pagehero:not(.blue) .wrap{padding-right:24px}.pagehero .deco{width:60px;top:22px;right:20px}.pagehero .deco2{width:44px;top:30px;right:96px}}
+img.wide-photo{border:3px solid #111;box-shadow:10px 10px 0 #111;transform:rotate(1.5deg)}
+.belief{border-color:#111!important}.belief h3::before{width:18px;height:18px;border:2px solid #111}
+section.whysteam{background:#2E5BFF;color:#fff}section.whysteam .muted{color:#E6ECFF}
+.founder-photo{border:3px solid #111!important;box-shadow:10px 10px 0 #111,0 0 0 0 #fff!important;transform:rotate(-2deg)}
+.hero .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pagehero:not(.blue){background:#14213D;color:#fff}.pagehero:not(.blue) svg{filter:drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff)}.pagehero:not(.blue) .eyebrow{color:#fff!important}
+.pagehero.blue{background:#0E9488;color:#fff}.pagehero.blue .eyebrow,.pagehero.blue .lead,.pagehero.blue p{color:#fff!important}
+.fcard.pink{background:#FF7EB6;color:#111;transform:rotate(1.5deg)}.fcard.pink p{color:#111}
+.feats .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1000px){.feats .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.feats .grid{grid-template-columns:1fr}}
+section.mint{background:#F3E9D6;color:#111;border-top:3px solid #111}section.mint .lead{color:#3B3B3B}section.mint .btn{background:#FFC21A;color:#111}section.mint .btn.ghost{background:#fff;color:#111}
+.peach{border-top:3px solid #111}
+section.peach{background:#F3E9D6!important;color:#111!important}section.peach .lead{color:#3B3B3B!important}section.peach .lead a{color:#111}section.peach .btn{background:#FFC21A;color:#111}section.peach .btn.ghost{background:#fff;color:#111}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&amp;display=swap" rel="stylesheet">
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="index.html"><svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#1A1A1A"/><path d="M14.5 35 L24 13 L33.5 35" fill="none" stroke="#F3F0EA" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.3 27 H29.7" stroke="#F3F0EA" stroke-width="3.2" stroke-linecap="round"/></svg><span>All Aboard STEAM</span></a>
-  <nav class="menu" aria-label="Main"><a href="index.html">Home</a><a href="mission.html" class="on" aria-current="page">Our mission</a><a href="founder.html">Founder</a></nav>
+  <nav class="menu" aria-label="Main"><a href="index.html">Home</a><a href="mission.html" class="on" aria-current="page">Our Mission</a><a href="founder.html">Founder</a></nav>
 </div></header>
 <main>
-<section class="butter"><div class="wrap" style="display:flex;flex-direction:column;align-items:flex-start;gap:24px"><span class="eyebrow" style="color:#5C5852">Our mission</span><h1 style="max-width:1100px;font-weight:700;font-size:clamp(34px,5.4vw,64px);line-height:1.1;letter-spacing:-0.03em">To empower individuals with all abilities by creating accessible, inclusive opportunities to discover, explore, and participate in STEAM.</h1></div></section>
-<section><div class="wrap split" style="align-items:center"><div style="display:flex;flex-direction:column;gap:18px"><p style="max-width:760px;font-size:clamp(18px,2vw,21px);line-height:1.65">A lifelong passion for science, technology, engineering, arts, and mathematics has driven me to seek ways to share that knowledge with the community that has welcomed me since my arrival in Santa Barbara.</p><p style="max-width:760px;font-size:clamp(18px,2vw,21px);line-height:1.65">Drawing on the technical skills and design thinking developed through my time in the Dos Pueblos Engineering Academy, I created my own STEAM course with the goal of making these disciplines accessible and engaging for anyone with a curiosity to learn.</p><p style="max-width:760px;font-size:clamp(18px,2vw,21px);line-height:1.65">It is my belief that education is most meaningful when it is passed forward, and this initiative represents my commitment to doing exactly that.</p><p class="muted" style="font-size:16px">Tyler Racine, founder</p></div><figure style="margin:0"><img class="wide-photo" src="workshop-room.webp" width="1600" height="1200" alt="Students and families making light-up cards at long tables during a workshop" loading="lazy"></figure></div></section>
-<section class="rule"><div class="wrap split"><h2>What we believe</h2><div class="beliefs"><div class="belief" style="--dot:#F26B4F"><h3>Curiosity first</h3><p class="muted">Questions lead the way.</p></div><div class="belief" style="--dot:#4D7CFE"><h3>Learning by doing</h3><p class="muted">Every project is built by hand.</p></div><div class="belief" style="--dot:#2FA36B"><h3>Everyone belongs</h3><p class="muted">All abilities, no experience needed.</p></div><div class="belief" style="--dot:#9B5DE5"><h3>Free to join</h3><p class="muted">No fees, ever.</p></div><div class="belief" style="--dot:#F2B705"><h3>Art is part of it</h3><p class="muted">Creativity sits beside science and math.</p></div></div></div></section>
-<section class="lilac"><div class="wrap split"><h2>Why STEAM, not just STEM</h2><div style="display:flex;flex-direction:column;gap:18px"><p style="font-size:22px;line-height:1.5">The A stands for art, and it matters.</p><p class="muted">Science and math explain how things work. Art and design help students imagine what could be. Putting them together teaches kids to think like inventors: curious, creative and willing to try again.</p></div></div></section>
+<section class="pagehero"><svg class="deco" viewBox="0 0 100 100"><path d="M50 6 L58 6 L60 18 L70 22 L79 14 L86 21 L78 30 L82 40 L94 42 V58 L82 60 L78 70 L86 79 L79 86 L70 78 L60 82 L58 94 H42 L40 82 L30 78 L21 86 L14 79 L22 70 L18 60 L6 58 V42 L18 40 L22 30 L14 21 L21 14 L30 22 L40 18 L42 6 Z" fill="#2E5BFF" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="50" cy="50" r="14" fill="#fff" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg><svg class="deco2" viewBox="0 0 90 110"><path d="M30 6 H60 M36 6 V40 L10 92 C6 100 12 106 20 106 H70 C78 106 84 100 80 92 L54 40 V6" fill="#fff" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M22 70 H68 L80 92 C84 100 78 106 70 106 H20 C12 106 6 100 10 92 Z" fill="#18B26B" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="38" cy="86" r="5" fill="#fff"/><circle cx="54" cy="80" r="3.5" fill="#fff"/></svg><div class="wrap" style="display:flex;flex-direction:column;align-items:flex-start;gap:24px"><span class="eyebrow" style="color:#5C5852">Our Mission</span><h1 style="max-width:1100px;font-weight:700;font-size:clamp(34px,5.4vw,64px);line-height:1.1;letter-spacing:-0.03em">To empower individuals with all abilities by creating accessible, inclusive opportunities to discover, explore, and participate in STEAM.</h1></div></section>
+<section class="story"><div class="wrap split" style="align-items:center"><div class="storycard"><p style="max-width:760px;font-size:clamp(18px,2vw,21px);line-height:1.65">A lifelong passion for science, technology, engineering, arts, and mathematics has driven us to seek ways to share that knowledge with the community that has welcomed us since our arrival in Santa Barbara.</p><p style="max-width:760px;font-size:clamp(18px,2vw,21px);line-height:1.65">Drawing on the technical skills and design thinking developed through our time in the Dos Pueblos Engineering Academy, we created our own STEAM course with the goal of making these disciplines accessible and engaging for anyone with a curiosity to learn.</p><p style="max-width:760px;font-size:clamp(18px,2vw,21px);line-height:1.65">It is our belief that education is most meaningful when it is passed forward, and this initiative represents our commitment to doing exactly that.</p><p class="muted" style="font-size:16px">Tyler Racine, Founder</p></div><figure class="polaroid2"><img class="wide-photo" src="workshop-room.webp" width="1600" height="1200" alt="Students and families making light-up cards at long tables during a workshop" loading="lazy"><figcaption>Light-up card day!</figcaption></figure></div></section>
+<section class="believe"><div class="wrap" style="display:flex;flex-direction:column;gap:44px"><div><h2>What we believe</h2><svg class="squig2" viewBox="0 0 220 16" aria-hidden="true"><path d="M3 10 Q20 2 38 9 T74 9 T110 9 T146 9 T182 9 T217 8" fill="none" stroke="#FF5A36" stroke-width="5" stroke-linecap="round"/></svg></div><div class="bgrid"><div class="bcard" style="background:#FF5A36;color:#fff"><span class="bicon"><svg viewBox="0 0 48 48" width="56" height="56" aria-hidden="true"><path d="M10 8 H38 V30 H22 L13 38 V30 H10 Z" fill="#fff" stroke="#111" stroke-width="3" stroke-linejoin="round"/><path d="M20 15 C20 11 28 11 28 15 C28 19 24 19 24 23" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round"/><circle cx="24" cy="27" r="1.8" fill="#111"/></svg></span><h3>Curiosity first</h3><p>Questions lead the way.</p></div><div class="bcard" style="background:#FF7EB6;color:#111"><span class="bicon"><svg viewBox="0 0 48 48" width="56" height="56" aria-hidden="true"><path d="M24 6 C13 6 6 14 6 23 C6 33 14 41 23 41 C27 41 28 38 26 35 C24 32 26 29 30 29 H34 C39 29 42 26 42 21 C42 12 34 6 24 6 Z" fill="#fff" stroke="#111" stroke-width="3" stroke-linejoin="round"/><circle cx="15" cy="22" r="3" fill="#FF5A36"/><circle cx="20" cy="14" r="3" fill="#2E5BFF"/><circle cx="29" cy="13" r="3" fill="#18B26B"/><circle cx="35" cy="20" r="3" fill="#FFC21A"/></svg></span><h3>Art belongs in science</h3><p>Creativity sits beside math and engineering.</p></div><div class="bcard" style="background:#2E5BFF;color:#fff"><span class="bicon"><svg viewBox="0 0 48 48" width="56" height="56" aria-hidden="true"><path d="M8 30 H28" stroke="#111" stroke-width="3" stroke-linecap="round"/><path d="M22 22 L32 30 L22 38" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="38" cy="16" r="6" fill="#fff" stroke="#111" stroke-width="3"/><path d="M36 11 L37 8 M42 13 L45 11 M38 22 L38 25" stroke="#111" stroke-width="2.5" stroke-linecap="round"/></svg></span><h3>Pass it forward</h3><p>Learning means the most when it is shared with the next person.</p></div></div></div></section>
+<section class="whysteam2"><div class="wrap" style="display:flex;flex-direction:column;gap:48px"><h2>Why STEAM, not just STEM</h2><div class="tiles"><div class="tile2" style="background:#FF5A36;color:#fff"><b>S</b><span>Science</span></div><div class="tile2" style="background:#18B26B;color:#fff"><b>T</b><span>Technology</span></div><div class="tile2" style="background:#FFFFFF;color:#111"><b>E</b><span>Engineering</span></div><div class="tile2 art" style="background:#FF7EB6;color:#111"><b>A</b><span>Art</span><em>the A!</em></div><div class="tile2" style="background:#FFC21A;color:#111"><b>M</b><span>Math</span></div></div><div class="split"><p style="font-size:clamp(24px,3vw,32px);line-height:1.3;font-weight:800">The A stands for art, and it matters.</p><p class="steamtext">Science and math explain how things work. Art and design help students imagine what could be. Putting them together teaches kids to think like inventors: curious, creative and willing to try again.</p></div></div></section>
 <section class="peach"><div class="wrap" style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:24px">
-  <h2 style="font-size:clamp(40px,6vw,72px);max-width:900px">Curious? Come build with us.</h2><p class="lead">Sign-up details are coming soon. Questions? Email tyleraracine@gmail.com or call (805) 618-5533.</p><div class="btns" style="justify-content:center"><a class="btn" href="mailto:tyleraracine@gmail.com">Email Tyler</a><a class="btn ghost" href="founder.html">Meet the founder</a></div></div></section>
+  <h2 style="font-size:clamp(40px,6vw,72px);max-width:900px">Curious? Come build with us.</h2><p class="lead">Anyone can sign up by emailing us at <a href="mailto:tyleraracine@gmail.com">tyleraracine@gmail.com</a>. Questions? Call (805) 618-5533.</p><div class="btns" style="justify-content:center"><a class="btn" href="mailto:tyleraracine@gmail.com?subject=Sign%20up%20for%20All%20Aboard%20STEAM">Sign up by email</a><a class="btn ghost" href="founder.html">Meet the founder</a></div></div></section>
 </main>
 <footer class="foot"><div class="wrap">
   <div class="fcols">
     <div class="fcol" style="max-width:320px"><div class="brand"><svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#F3F0EA"/><path d="M14.5 35 L24 13 L33.5 35" fill="none" stroke="#1A1A1A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.3 27 H29.7" stroke="#1A1A1A" stroke-width="3.2" stroke-linecap="round"/></svg><span>All Aboard STEAM</span></div><span>Hands-on STEAM programs for students, open to everyone.</span></div>
-    <div class="fcol"><b>Explore</b><a href="index.html">Home</a><a href="mission.html">Our mission</a><a href="founder.html">Founder</a></div>
+    <div class="fcol"><b>Explore</b><a href="index.html">Home</a><a href="mission.html">Our Mission</a><a href="founder.html">Founder</a></div>
     <div class="fcol"><b>Contact</b><span>Cell: <a href="tel:+18056185533">(805) 618-5533</a></span><span>Email: <a href="mailto:tyleraracine@gmail.com">tyleraracine@gmail.com</a></span></div>
   </div>
   <div class="fbase"><span>© 2026 All Aboard STEAM</span><span>allaboardsteam.org</span></div>
